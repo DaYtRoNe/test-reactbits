@@ -7,7 +7,7 @@ import DotGrid from './components/DotGrid.tsx'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    {/* <SplashCursor /> */}
+    <SplashCursor />
     <App />
   </StrictMode>,
 )
